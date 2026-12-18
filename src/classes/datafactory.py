@@ -189,7 +189,6 @@ def download_and_unzip_files(url: str, destination: str | Path, unzip_destinatio
     headers = {
         "User-Agent": "MADRAS-Data-App/1.0 (+https://github.com/PedestrianDynamics/madras-data-app)"
     }
-    
     response = requests.get(
         url,
         headers=headers,
