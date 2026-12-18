@@ -39,7 +39,7 @@ class DataConfig:
     # results
     processed_directory: Path
     files: List[str] = field(default_factory=list)
-    url: str = "https://zenodo.org/records/13830435/files/Data_Madras.zip?download=1"  # "https://go.fzj.de/madras-data"
+    url: str = "https://zenodo.org/api/records/13830435/files/Data_Madras.zip/content"  # "https://go.fzj.de/madras-data"
 
     def __post_init__(self) -> None:
         """Initialize the DataConfig instance by retrieving files."""
